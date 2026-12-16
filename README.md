@@ -80,3 +80,4 @@ Awesome list of Czech services supporting paying with Bitcoin (or other cryptocu
 - 🧡⚡ [Mullvad VPN](https://mullvad.net/) – Mullvad is a VPN service that prioritizes privacy and anonymity by not requiring personal information, minimizing logging, and allowing payment with cash or cryptocurrency.
 - 🧡⚡ [silent.link](https://silent.link/) – Experience borderless connectivity in 160+ countries with no KYC, data limits, or expirations - just pay as you go and enjoy uninterrupted service.
 - 🧡⚡ [Mobimatter](https://mobimatter.com/) – MobiMatter is the eSIM marketplace where travelers can discover, compare and buy offers from best telecom providers worldwide.
+- 🧡⚡ [priveSIM](https://privesim.com/) – Prepaid travel data eSIMs for 177 countries and regional zones. Accepts Bitcoin, Lightning, Monero, and other cryptocurrencies with no account required.
